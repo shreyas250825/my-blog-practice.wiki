@@ -1,0 +1,6 @@
+# Installation
+- git clone ...
+- cd ...
+- npm install
+- npm start
+``[Installation]([Installation Guide](https://github.com/yourusername/my-blog-practice/wiki/Installation))``
